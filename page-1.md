@@ -1,6 +1,6 @@
 Planning:  
 
-Variables=  
+**Variables** 
 
 ballSize, paddle(s)Xpos, paddle(s)Width & Height(Const) 
 
@@ -10,7 +10,7 @@ startingPos = true// this is to make sure the ball starts at the same place ever
 playerScore // this is to record the player's score
 aiScore// this is to record the ai's score
 gameRun = true // this is for running game and game over 
-**
+***
  
 
 Array  
@@ -30,7 +30,7 @@ Events
 Keydown // runs keyPressed function  
 
 Keyup // runs keyPressed function 
-
+***
  
 
 Functions  
@@ -71,4 +71,4 @@ paddleplayermove
 //if the person presses the up arrow move the paddle up
 
 //if the person presses the down arrow move the paddle down
-
+***
