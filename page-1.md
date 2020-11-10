@@ -10,7 +10,7 @@ startingPos = true// this is to make sure the ball starts at the same place ever
 playerScore // this is to record the player's score
 aiScore// this is to record the ai's score
 gameRun = true // this is for running game and game over 
-
+**
  
 
 Array  
